@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – Perun</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+    line-height: 1.55;
+  }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  h2 { font-size: 1.15rem; margin-top: 2.2em; }
+  .meta { opacity: 0.65; font-size: 0.9rem; margin-bottom: 2em; }
+  .lang-switch { font-size: 0.9rem; margin-bottom: 2em; }
+  .lang-switch a { margin-right: 12px; }
+  ul { padding-left: 1.3em; }
+  code { font-size: 0.92em; }
+  hr { border: none; border-top: 1px solid currentColor; opacity: 0.15; margin: 3em 0; }
+</style>
+</head>
+<body>
+
+<div class="lang-switch"><a href="#de">Deutsch</a><a href="#en">English</a></div>
+
+<section id="de" lang="de">
+<h1>Datenschutzerklärung</h1>
+<p class="meta">Perun – Wetter- und Energie-App für iPhone und iPad · Stand: August 2026</p>
+
+<p>Perun kommt ohne Benutzerkonto, ohne eigenen Server, ohne Werbung und ohne
+Tracking aus. Diese Erklärung beschreibt vollständig, welche Daten bei der
+Nutzung der App entstehen und was damit geschieht.</p>
+
+<h2>Verantwortlicher</h2>
+<p>Holger Dähn<br>
+E-Mail: <a href="mailto:apple-feedback@kundida.de">apple-feedback@kundida.de</a><br>
+Support-Seite: <a href="https://holgerdaehn.github.io">holgerdaehn.github.io</a></p>
+
+<h2>Welche Daten verarbeitet Perun?</h2>
+<p><strong>Standort.</strong> Wenn du „Meinen Standort verwenden“ wählst,
+bestimmt iOS einmalig deine Koordinaten (Core Location, Berechtigung „Bei
+Nutzung der App“). Perun verfolgt deinen Standort nicht fortlaufend im
+Hintergrund. Für manuell gesuchte Orte übermittelst du den Ortsnamen an die
+Ortssuche.</p>
+
+<p><strong>Koordinaten des gewählten Ortes.</strong> Um Wetter-, Radar- und
+Warnungsdaten abzurufen, sendet Perun ausschließlich die Koordinaten des
+jeweils angezeigten Ortes an folgende öffentliche Dienste:</p>
+<ul>
+  <li><strong>Open-Meteo</strong> (open-meteo.com) – Wettervorhersage, Modellvergleich, Ortssuche und, bei aktivierter Energie-Funktion, die Sonneneinstrahlungsprognose für die PV-Berechnung.</li>
+  <li><strong>Deutscher Wetterdienst</strong> (dwd.de) – Regenradar und amtliche Wetterwarnungen.</li>
+</ul>
+<p>Aktivierst du zusätzlich den optionalen Energie-Bereich, ruft Perun Strompreise
+bei Energy-Charts (Bundesnetzagentur) bzw. aWATTar ab – dabei werden keine
+Standortdaten übertragen, nur der Marktzeitraum.</p>
+
+<p>Diese Anfragen laufen direkt vom Gerät zum jeweiligen Dienst, ohne einen
+Server von Perun dazwischen. Die Koordinaten lassen sich keiner Person
+zuordnen – es werden keine Namen, Konten oder Gerätekennungen mitgeschickt,
+die über das für eine HTTP-Anfrage technisch Notwendige hinausgehen.</p>
+
+<h2>Was Perun nicht tut</h2>
+<ul>
+  <li>Kein Benutzerkonto, keine Registrierung.</li>
+  <li>Kein Tracking, keine Analyse- oder Werbe-SDKs Dritter.</li>
+  <li>Keine Verknüpfung von Standort- oder Nutzungsdaten mit deiner Identität.</li>
+  <li>Keine Weitergabe von Daten zu anderen als den oben genannten Zwecken.</li>
+</ul>
+
+<h2>Lokale Speicherung</h2>
+<p>Gespeicherte Orte, Einstellungen, zuletzt geladene Wetter- und Energiedaten
+sowie angelegte Pläne bleiben auf deinem Gerät (in den App-Einstellungen von
+iOS). Es gibt keine Übertragung an Perun selbst – es existiert kein Server,
+der diese Daten empfangen könnte.</p>
+
+<h2>iCloud-Synchronisation</h2>
+<p>Auf Wunsch gleicht Perun deine Pläne, Favoriten und Einstellungen über den
+privaten iCloud-Schlüssel-Wert-Speicher (<code>NSUbiquitousKeyValueStore</code>)
+zwischen deinen eigenen Geräten ab, wenn diese mit demselben iCloud-Account
+angemeldet sind. Dafür legt Perun kein eigenes Benutzerkonto an – genutzt wird
+ausschließlich dein ohnehin vorhandener Apple-Account. Die Daten laufen dabei
+ausschließlich über Apples iCloud-Infrastruktur, nie über einen Server von
+mir, und sind nur für dich sichtbar. Du kannst die Synchronisation in den
+Perun-Einstellungen jederzeit abschalten; deaktivierst du iCloud für Perun
+oder bist du nicht bei iCloud angemeldet, bleibt alles wie zuvor rein lokal
+auf dem Gerät.</p>
+
+<h2>Benachrichtigungen</h2>
+<p>Erinnerungen (z. B. vor einsetzendem Regen, zu günstigen Strompreisen oder
+zu einem geplanten Termin) werden lokal auf deinem Gerät mit dem
+Apple-Framework <code>UserNotifications</code> geplant. Es gibt keinen
+Push-Server und keine Übertragung an Dritte.</p>
+
+<h2>Deine Rechte</h2>
+<p>Da Perun keine personenbezogenen Daten auf eigenen oder fremden Servern
+speichert, lassen sich alle bei dir entstandenen Daten durch Löschen der App
+oder Zurücksetzen der Einstellungen vollständig entfernen. Für Fragen zu
+Auskunft, Berichtigung oder Löschung schreib mir über die oben genannte
+E-Mail-Adresse.</p>
+
+<h2>Änderungen dieser Erklärung</h2>
+<p>Ändert sich, welche Daten Perun verarbeitet, wird diese Seite aktualisiert.
+Das Datum oben zeigt den letzten Stand.</p>
+
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p class="meta">Perun – Weather and energy app for iPhone and iPad · Last updated: August 2026</p>
+
+<p>Perun works without a user account, without a server of its own, without
+ads and without tracking. This page describes in full what data is created
+while using the app and what happens to it.</p>
+
+<h2>Controller</h2>
+<p>Holger Dähn<br>
+Email: <a href="mailto:apple-feedback@kundida.de">apple-feedback@kundida.de</a><br>
+Support page: <a href="https://holgerdaehn.github.io">holgerdaehn.github.io</a></p>
+
+<h2>What data does Perun process?</h2>
+<p><strong>Location.</strong> When you choose "Use my location", iOS
+resolves your coordinates once (Core Location, "While Using the App"
+permission). Perun does not track your location continuously in the
+background. For manually searched places, you send the place name to the
+location search.</p>
+
+<p><strong>Coordinates of the selected place.</strong> To fetch weather,
+radar and warning data, Perun sends only the coordinates of the place
+currently shown to these public services:</p>
+<ul>
+  <li><strong>Open-Meteo</strong> (open-meteo.com) – weather forecast, model comparison, place search and, when the energy section is enabled, the solar irradiance forecast used for the PV estimate.</li>
+  <li><strong>Deutscher Wetterdienst / DWD</strong> (dwd.de) – rain radar and official weather warnings.</li>
+</ul>
+<p>If you additionally enable the optional energy section, Perun fetches
+electricity prices from Energy-Charts (Bundesnetzagentur) or aWATTar – no
+location data is transmitted for this, only the market time window.</p>
+
+<p>These requests go directly from your device to the respective service,
+with no Perun server in between. The coordinates cannot be linked to a
+person – no names, accounts or device identifiers are sent beyond what is
+technically required for an HTTP request.</p>
+
+<h2>What Perun does not do</h2>
+<ul>
+  <li>No user account, no registration.</li>
+  <li>No tracking, no third-party analytics or advertising SDKs.</li>
+  <li>No linking of location or usage data to your identity.</li>
+  <li>No sharing of data for purposes other than those listed above.</li>
+</ul>
+
+<h2>Local storage</h2>
+<p>Saved places, settings, the most recently loaded weather and energy data,
+and any plans you create stay on your device (in iOS's app storage). There is
+no transmission to Perun itself – no server exists that could receive this
+data.</p>
+
+<h2>iCloud sync</h2>
+<p>If you choose to, Perun syncs your plans, favourites and settings between
+your own devices via Apple's private iCloud key-value store
+(<code>NSUbiquitousKeyValueStore</code>), as long as they're signed in to the
+same iCloud account. This does not create a Perun account of any kind – it
+only uses the Apple account you already have. The data travels exclusively
+through Apple's iCloud infrastructure, never through a server of mine, and is
+visible to you alone. You can turn sync off at any time in Perun's settings;
+if iCloud is off for Perun, or you're not signed in to iCloud, everything
+stays purely local on the device, as before.</p>
+
+<h2>Notifications</h2>
+<p>Reminders (for example before rain starts, for cheap electricity prices,
+or for a planned activity) are scheduled locally on your device using
+Apple's <code>UserNotifications</code> framework. There is no push server
+and no transmission to third parties.</p>
+
+<h2>Your rights</h2>
+<p>Because Perun does not store personal data on its own or any third-party
+server, all data created on your device can be fully removed by deleting
+the app or resetting its settings. For questions about access, correction
+or deletion, reach me via the email address above.</p>
+
+<h2>Changes to this policy</h2>
+<p>If what data Perun processes changes, this page will be updated. The date
+above shows the last revision.</p>
+
+</section>
+
+</body>
+</html>
